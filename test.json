@@ -1,0 +1,20 @@
+{
+  "sites": [
+    {
+      "key": "test_live",
+      "name": "公开测试直播",
+      "type": 1,
+      "api": "https://ghproxy.net/https://raw.githubusercontent.com/imdaxin/tvbox/main/live.txt"
+    }
+  ],
+  "lives": [
+    {
+      "name": "测试频道",
+      "type": 0,
+      "url": "https://ghproxy.net/https://raw.githubusercontent.com/imdaxin/tvbox/main/live.txt"
+    }
+  ],
+  "parses": [],
+  "flags": [],
+  "ads": []
+}
